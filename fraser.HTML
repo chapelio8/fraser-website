@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fraser</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #050505;
+            overflow: hidden;
+        }
+
+        /* Glowing background circles */
+        .glow {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(100px);
+            animation: float 10s infinite ease-in-out;
+        }
+
+        .glow1 {
+            width: 300px;
+            height: 300px;
+            background: #00ffff;
+            top: 10%;
+            left: 15%;
+        }
+
+        .glow2 {
+            width: 350px;
+            height: 350px;
+            background: #ff00ff;
+            bottom: 10%;
+            right: 15%;
+            animation-delay: 2s;
+        }
+
+        .glow3 {
+            width: 250px;
+            height: 250px;
+            background: #00ff88;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            animation-delay: 4s;
+        }
+
+        @keyframes float {
+            0%,100% {
+                transform: translateY(0px) scale(1);
+            }
+
+            50% {
+                transform: translateY(-40px) scale(1.1);
+            }
+        }
+
+        /* Main content */
+        .content {
+            text-align: center;
+            z-index: 10;
+        }
+
+        h1 {
+            font-size: 6rem;
+            color: white;
+            text-transform: uppercase;
+            letter-spacing: 10px;
+            text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 40px #00ffff, 0 0 80px #00ffff;
+        }
+
+        p {
+            color: #ddd;
+            margin-top: 15px;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="glow glow1"></div>
+    <div class="glow glow2"></div>
+    <div class="glow glow3"></div>
+
+    <div class="content">
+        <h1>Fraser</h1>
+        <p>Welcome to Fraser's Website</p>
+    </div>
+
+</body>
+</html>
